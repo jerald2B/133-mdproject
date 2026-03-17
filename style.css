@@ -26,7 +26,11 @@ a:hover {
 
 body {
 	font:x-small/1.4 Tahoma, Verdana, Helvetica, Arial, sans-serif;
-	background:#FFF url(./pics/bg.gif) repeat top left;
+	background:#FFF url(./pics/background.gif) repeat top left;
+	background-repeat: no-repeat;
+	background-position: center;
+	background-attachment: fixed;
+	background-size: cover;
 	color:#555040;
 	margin:0;
 	padding:0;
@@ -34,7 +38,7 @@ body {
 
 .page-wrapper {
 	margin:0 0 0 45px;
-	background:#FFF url(style/bg_container.gif) repeat-y top left;
+	background:#FFF url(./pics/bg_container.gif) repeat-y top left;
 	width: 640px !important; 
 	width /**/:650px; /* IE5/Win */
 	padding:0 5px;
