@@ -8,11 +8,17 @@
    designer's written permission. However, feel free to study the CSS and use 
    techniques you learn from it elsewhere. */
    
-   
+@keyframes zenFloat {
+    0% { transform: translate(0, 0); opacity: 0; filter: blur(10px); }
+    15% { opacity: 1; filter: blur(0); } /* Quick fade in */
+    33% { transform: translate(5px, -10px); } /* Drifts up-right */
+    66% { transform: translate(-4px, -3px); } /* Drifts left */
+    100% { transform: translate(0, 0); }
 
-/* CSS Document */
+}
+
 a:link {
-	color:#8297A7;
+	color:#020202;
 	text-decoration:underline;
 }
 
@@ -49,12 +55,13 @@ body {
 	border-bottom:5px solid #FFF;
 	position:relative;
 	font-size:110%;
+	animation: zenFloat 20s ease-in-out infinite;
 }
 
 header {
 	width:640px;
 	height:75px;
-	background:#FFF url(style/page_header.jpg) no-repeat top left;
+	background:#FFF url(./style/page_header.jpg) no-repeat top left;
 }
 
 .summary {
@@ -89,7 +96,7 @@ header {
 	left:410px;
 	width:230px;
 	height:120px;
-	background:transparent url(style/button_html.gif) no-repeat top left;
+	background:transparent url(./style/button_html.gif) no-repeat top left;
 	overflow:hidden;
 
 	text-indent: 100%;
@@ -116,7 +123,8 @@ header h1, header h2 {
 .preamble {
 	margin-right:235px;
 	padding:5px;
-	background:#E9E6D9;
+	background:#b10404;
+	background-image: url(./style/shooting\ star.gif);
 }
 
 .preamble h3 {
@@ -126,7 +134,9 @@ header h1, header h2 {
 	height:24px;
 	text-indent:-9000px;
 	overflow:hidden;
-	background:transparent url(style/title_the_road.gif) no-repeat top left;
+	background:transparent url(./style/title_the_road.gif) no-repeat top left;
+	 animation: zenFloat 20s ease-in-out infinite;
+    animation-delay: 0.5s;
 }
 
 .preamble p {
@@ -141,6 +151,8 @@ header h1, header h2 {
 .supporting {
 	margin-right:235px;
 	padding:5px;
+	animation: zenFloat 7s ease-in-out infinite;
+    animation-delay: 1.2s;
 }
 
 .sidebar {
@@ -175,10 +187,10 @@ footer a:hover {
 	height:24px;
 }
 
-.explanation h3 { 		background:transparent url(style/title_so_what.png) no-repeat top left; }
-.participation h3 { 	background:transparent url(style/title_participation.gif) no-repeat top left; }
-.benefits h3 { 			background:transparent url(style/title_benefits.gif) no-repeat top left; }
-.requirements h3 { 		background:transparent url(style/title_requirements.gif) no-repeat top left; }
+.explanation h3 { 		background:transparent url(./style/title_so_what.png) no-repeat top left; }
+.participation h3 { 	background:transparent url(./style/title_participation.gif) no-repeat top left; }
+.benefits h3 { 			background:transparent url(./style/title_benefits.gif) no-repeat top left; }
+.requirements h3 { 		background:transparent url(./style/title_requirements.gif) no-repeat top left; }
 
 .preamble h3,
 .explanation h3,
@@ -209,7 +221,7 @@ footer a:hover {
 	margin:0 0 5px;
 	list-style-type:none;
 	white-space:nowrap;
-	background: transparent url(style/bullet_normal.gif) no-repeat 0 1px;
+	background: transparent url(./style/bullet_normal.gif) no-repeat 0 1px;
 }
 
 .design-selection ul, #lfavorites ul {
@@ -224,12 +236,12 @@ footer a:hover {
 	list-style-type:none;
 	clear:left;
 	white-space:nowrap;
-	background: transparent url(style/bullet_styles.gif) no-repeat 0 3px;
+	background: transparent url(./style/bullet_styles.gif) no-repeat 0 3px;
 }
 
 .sidebar h3 {
 	margin:0 0 10px;
-	background:#6E6855 url(style/link_list_h3.gif) repeat-y top left;
+	background:#6E6855 url(./style/link_list_h3.gif) repeat-y top left;
 	padding:5px 5px 5px 15px;
 	font-weight:bold;
 	color:#E9E6D9;
